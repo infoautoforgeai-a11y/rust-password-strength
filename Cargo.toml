@@ -1,0 +1,6 @@
+[package]
+name = "rust-password-strength"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Estimate password strength with transparent rules."
